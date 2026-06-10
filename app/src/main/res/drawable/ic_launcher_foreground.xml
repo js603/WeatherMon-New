@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Center is at (54, 54), radius is 28 (fits perfectly within 66dp safe zone) -->
+
+    <!-- 1. Outer Dark Silhouette Rim (radius 29) -->
+    <path
+        android:fillColor="#15171C"
+        android:pathData="M54,25 A29,29 0 1,0 54,83 A29,29 0 1,0 54,25" />
+
+    <!-- 2. Bottom half (Metallic Light-Grey Semicircle) -->
+    <path
+        android:pathData="M26,54 A28,28 0 0,0 82,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="70"
+                android:endY="82"
+                android:startX="38"
+                android:startY="54"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#979DA3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Top half (Metallic Sky Blue Semicircle) -->
+    <path
+        android:pathData="M26,54 A28,28 0 0,1 82,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72"
+                android:endY="54"
+                android:startX="36"
+                android:startY="28"
+                android:type="linear">
+                <item android:color="#4CA7E3" android:offset="0.0" />
+                <item android:color="#1F5A9E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4. Glossy Highlight Reflection (Top glass sheen) -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M31,34 A4,8 45 0,1 42,32 A2,4 45 0,0 31,34" />
+
+    <!-- 5. Cloud inside the blue weather hemisphere -->
+    <path
+        android:fillColor="#EAF8FF"
+        android:pathData="M37,45 A2.5,2.5 0 0,1 39.5,42.5 A3,3 0 0,1 43.5,41.5 A3,3 0 0,1 47.5,44.5 H37 z" />
+
+    <!-- 6. Divider Belt (Pokeball Horizontal Dark Band) -->
+    <path
+        android:fillColor="#15171C"
+        android:pathData="M26.2,51.8 h55.6 v4.4 h-55.6 z" />
+
+    <!-- 7. Center Button Frame (Pokeball Core Frame) -->
+    <path
+        android:fillColor="#15171C"
+        android:pathData="M54,45.5 A8.5,8.5 0 1,0 54,62.5 A8.5,8.5 0 1,0 54,45.5" />
+
+    <!-- 8. Center Button Outer Core -->
+    <path
+        android:fillColor="#E1E4E7"
+        android:pathData="M54,48 A6,6 0 1,0 54,60 A6,6 0 1,0 54,48" />
+
+    <!-- 9. Inner Core Button Sheen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,50 A4,4 0 1,0 54,58 A4,4 0 1,0 54,50" />
+
+</vector>

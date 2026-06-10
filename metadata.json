@@ -1,0 +1,6 @@
+{
+  "name": "웨더몬",
+  "description": "현실의 날씨와 시간에 따라 포켓몬 생태계가 변하는 레트로 픽셀풍 텍스트 RPG",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
